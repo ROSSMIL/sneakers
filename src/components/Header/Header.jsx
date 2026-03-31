@@ -81,12 +81,15 @@ const Header = () => {
             </Box>
 
             <Typography
+              component={Link}
+              to="/contacts"
               sx={{
                 color: "#fff",
                 textDecoration: "none",
                 fontSize: "14px",
                 opacity: 0.5,
                 "&:hover": { opacity: 1 },
+                cursor: "pointer",
               }}
             >
               Контакты

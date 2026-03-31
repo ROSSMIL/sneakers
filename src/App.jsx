@@ -15,6 +15,7 @@ import Footer from "./components/Footer/Footer";
 import ProductCard from "./components/ProductCard/ProductCard";
 import News from "./components/News/News";
 import Cart from "./Pages/Cart";
+import Contacts from "./components/Contacts/Contacts";
 
 function App() {
   const { products, cartData, addToCart } = useContext(productsContext);
@@ -60,6 +61,7 @@ function App() {
           }
         />
         <Route path="/cart" element={<Cart />} />
+        <Route path="/contacts" element={<Contacts />} />
       </Routes>
 
       <Footer />
